@@ -69,7 +69,7 @@ valuesFrom:
 To override per-environment, regenerate the **same** ConfigMap name with
 `behavior: replace` from an overlay — no second `-overrides` ConfigMap needed.
 
-## Apps (48)
+## Apps (49)
 
 | App | Chart source |
 |-----|--------------|
@@ -84,6 +84,7 @@ To override per-environment, regenerate the **same** ConfigMap name with
 | flipt | helm.flipt.io |
 | metrics-server | kubernetes-sigs/metrics-server |
 | reloader | stakater |
+| renovate-operator | helm.mogenius.com/public |
 | coredns | ghcr/coredns (OCI) |
 | spegel | ghcr/spegel-org (OCI) |
 | step-certificates | smallstep.github.io/helm-charts |

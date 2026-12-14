@@ -1,0 +1,35 @@
+replicaCount: 1
+
+config:
+  defaultJobBackoffLimit: 1
+  defaultJobActiveDeadlineSeconds: 1800
+  deleteSuccessfulJobs: false
+  jobTTLSecondsAfterFinished: -1
+  globalParallelismLimit: 0
+
+ingress:
+  enabled: false
+  # ingressClassName: nginx
+  # host: renovate.example.com
+
+# webhook:
+#   enabled: false
+
+# auth:
+#   # OIDC provider for the UI (optional)
+#   provider: ""
+#   clientId: ""
+#   existingSecret:
+#     name: ""
+#     clientSecretKey: clientSecret
+
+# authorization:
+#   defaults:
+#     adminGroups: []
+
+resources: {}
+  # requests:
+  #   cpu: 100m
+  #   memory: 128Mi
+  # limits:
+  #   memory: 256Mi
