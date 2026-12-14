@@ -27,7 +27,7 @@ pangolin:
   apiKey: ""
   orgId: ""
   baseUrl: https://api.pangolin.net/v1
-  newtImage: fosrl/newt:1.22.1
+  newtImage: fosrl/newt:1.22.2
 
 controller:
   gatewayClassName: pangolin
