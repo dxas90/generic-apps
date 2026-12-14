@@ -6,4 +6,4 @@ spec:
   interval: 1h
   url: https://github.com/dxas90/pangolin-gateway-controller
   ref:
-    tag: v0.12.0
+    tag: v0.13.0
