@@ -1,0 +1,2 @@
+# Chart defaults — override in your consumer kustomization
+# https://github.com/DependencyTrack/helm-charts/blob/main/charts/dependency-track/values.yaml

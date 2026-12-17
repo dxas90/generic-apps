@@ -69,7 +69,7 @@ valuesFrom:
 To override per-environment, regenerate the **same** ConfigMap name with
 `behavior: replace` from an overlay — no second `-overrides` ConfigMap needed.
 
-## Apps (49)
+## Apps (50)
 
 | App | Chart source |
 |-----|--------------|
@@ -78,6 +78,7 @@ To override per-environment, regenerate the **same** ConfigMap name with
 | aws-load-balancer-controller | aws.github.io/eks-charts |
 | bifrost | maximhq.github.io/bifrost/helm-charts |
 | cert-manager | charts.jetstack.io |
+| dependency-track | dependencytrack.github.io/helm-charts |
 | external-secrets | charts.external-secrets.io |
 | growthbook | ghcr.io/growthbook/charts (OCI) |
 | external-dns | kubernetes-sigs/external-dns |

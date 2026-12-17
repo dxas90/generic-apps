@@ -1,0 +1,31 @@
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: dependency-track
+spec:
+  interval: 15m
+  timeout: 10m
+  releaseName: dependency-track
+  maxHistory: 3
+  install:
+    crds: CreateReplace
+    remediation:
+      retries: 3
+  upgrade:
+    crds: CreateReplace
+    cleanupOnFail: true
+    remediation:
+      retries: 3
+  driftDetection:
+    mode: enabled
+  valuesFrom:
+  - kind: ConfigMap
+    name: dependency-track-values
+    valuesKey: values.yaml
+  chart:
+    spec:
+      chart: dependency-track
+      version: 0.41.0
+      sourceRef:
+        kind: HelmRepository
+        name: dependency-track
