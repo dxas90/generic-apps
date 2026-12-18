@@ -22,10 +22,6 @@ spec:
   - kind: ConfigMap
     name: dependency-track-values
     valuesKey: values.yaml
-  chart:
-    spec:
-      chart: dependency-track
-      version: 0.41.0
-      sourceRef:
-        kind: HelmRepository
-        name: dependency-track
+  chartRef:
+    kind: OCIRepository
+    name: dependency-track

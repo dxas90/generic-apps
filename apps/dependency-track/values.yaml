@@ -1,2 +1,41 @@
-# Chart defaults — override in your consumer kustomization
-# https://github.com/DependencyTrack/helm-charts/blob/main/charts/dependency-track/values.yaml
+database:
+  # -- JDBC URL for the PostgreSQL database
+  jdbcUrl: "jdbc:postgresql://postgresql:5432/dtrack?reWriteBatchedInserts=true"
+  # -- Reference to an existing Secret with keys: username, password
+  existingSecret:
+    name: "dependency-track-db"
+    usernameKey: username
+    passwordKey: password
+
+fileStorage:
+  # -- "local" (PVC) or "s3". Use "s3" or an RWX StorageClass for multiple replicas.
+  provider: local
+  local:
+    size: 10Gi
+    storageClassName: ""
+    accessModes:
+      - ReadWriteOnce
+
+apiServer:
+  # -- "monolith" (single Deployment) or "split" (separate web + worker Deployments)
+  topology: monolith
+
+frontend:
+  enabled: true
+
+ingress:
+  enabled: false
+  # ingressClassName: nginx
+  # hostname: dtrack.example.com
+  # tls: []
+
+secretManagement:
+  provider: database
+  database:
+    kek:
+      # -- Reference an existing Secret containing the KEK.
+      # Generate with: openssl rand -base64 32
+      existingSecret:
+        name: "dependency-track-kek"
+        key: secretKey
+
