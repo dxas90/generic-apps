@@ -1,3 +1,4 @@
+# https://github.com/DependencyTrack/helm-charts/blob/main/charts/dependency-track/values.yaml
 database:
   # -- JDBC URL for the PostgreSQL database
   jdbcUrl: "jdbc:postgresql://postgresql:5432/dtrack?reWriteBatchedInserts=true"
@@ -38,4 +39,3 @@ secretManagement:
       existingSecret:
         name: "dependency-track-kek"
         key: secretKey
-
