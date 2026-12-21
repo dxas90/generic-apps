@@ -25,7 +25,7 @@ spec:
   chart:
     spec:
       chart: bifrost
-      version: 2.1.53
+      version: 2.1.54
       sourceRef:
         kind: HelmRepository
         name: bifrost
